@@ -35,6 +35,8 @@ The rest of the columns determine parameters for each step. Empty cell means it 
 
 While technically it is possible to write any scenario using the default keywords distributed with the application, we will provide a mechanism for users to extend the library themselves both by hierarchy of excel sub-scenarios as well as by scripting new keyword classes directly using the [Gears API]().
 
+> Note: Extending keywords is not yet available.
+
 # Keyword-Library
 
 All pre-built keywords are based on a principle of black-boxing. The scenario thus should be independent on any internal structure of the application under-test. The same keyword which works on javascript framework-driven websites should also work on legacy web-sites. 
