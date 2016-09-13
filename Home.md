@@ -44,12 +44,43 @@ All pre-built keywords are based on a principle of black-boxing. The scenario th
 Here follows the list of existing keywords and their sample use:
 
 ## Click
+
 Clicks an element identified by a visible text on the screen. It accepts a What as a mandatory parameter, which is the text it should look for. It only clicks on exact text matches (case insensitive). If there is no readable text visible (i.e. icon button) you can provide any unique attribute value of the HTML element (e.g. id) as the What parameter. Click will scan all attribute values, so you do not have to provide the attribute's name, just the value.
+
+| Discriminator | What |
+| ------------- | ---- |
+| Click         | Save |
+> This scenario will click on a first element with text equal to 'save' (case insensitive)
 
 If multiple matches are found, Click will done on the first match found. For this scenario you can use optional Where parameter. Where parameter can contain one of four directional values: left, right, top, bottom. That way you can specify which of the multiple instances should be clicked.
 
 > Where parameter is a subject for future extensions
 
-| Discriminator | What |
-| ------------- | ---- |
-| Click         | Save |
+| Discriminator | What | Where  |
+| ------------- | ---- | ------ |
+| Click         | Save | bottom |
+
+> This scenario will click on an element with text equal to 'save' (case insensitive) which is the lowest on the screen.
+
+All valid values for Where parameter:
+* left
+* right
+* top
+* bottom
+
+## Fill
+
+Sends keyboard text input to a text field or multi-line text area. The 'What' parameter indicates a visible label text relative to the input field. This will work for traditional label tags as well as grey 'placeholder' text inside elements.
+
+| Discriminator | What  | Text  |
+| ------------- | ----- | ----- |
+| Fill          | login | user1 |
+
+Fill also has an optional Where parameter which works same as for Click keyword.
+
+| Discriminator | What  | Text  | Where |
+| ------------- | ----- | ----- | ----- |
+| Fill          | Name  | John  | left  |
+> This scenario would fill the first text field from the left side of the screen which is labeled 'Name' with value 'John'
+
+> This scenario will find a text field most relative to a 'login' label and enter text 'user1' to it.
