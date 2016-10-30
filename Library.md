@@ -4,6 +4,7 @@
 | Click         | Login | Clicks first element with text 'login' |
 | Click         | 2. button Login from right| Sorts all buttons with text 'login' by their X position from the rightomost to left, then it clicks on the second one in that order|
 | Click         | link 'Home from left' from right| Clicks first link with text 'Home from right' found from the right side of the screen |
+| Click         | 24th button 'Delete' below first name | Clicks 24th input containing text 'delete' found anywhere under an element with text 'first name'|
 
 # Keyword-Library
 
