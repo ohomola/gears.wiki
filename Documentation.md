@@ -34,27 +34,26 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 ## GoToUrl 
 # Common Keyword properties
 # Web element instructions
-Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a very specific syntax which a simplified english expression. It allows only as much flexibility to cover main use-cases in order to keep it simple enough to use.
+Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a simplified english expression syntax. The syntax structure effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
 
-The instruction effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
-1. Order - this indicates you're asking for Nth element. For example the '1st' in '1st button'. If not specified, 1 is used.
-1. Subject type - Indicates the type of element you are looking for. Default is Any element type. If specified can be one of the following:
-  1. button
-  1. link
-  1. input
-  1. textArea _(treated same as input)_
-  1. textfield _(treated same as input)_
-1. Subject name - visible name of what you are looking for. This must be full - no partial matches are considered.
-1. Direction - indicates where you are looking for the element. Default is 'Near' which is generic enough although not reliable when multiple occurences of the seached element exist. This can be also one of the following values:
-  1. left from - only takes elements left from another element (must provide Locale)
-  1. right from - only takes elements right from another element (must provide Locale)
-  1. above - only takes elements above another element (must provide Locale)
-  1. below - only takes elements below another element (must provide Locale)
-  1. from right - goes from right edge of the browser i.e. sorts elements by their X coordinates descending.
-  1. from left - goes from left edge of the browser i.e. sorts elements by their X coordinates ascending.
-  1. from bottom- goes from left edge of the browser i.e. sorts elements by their Y coordinates descending.
-  1. from top - goes from left edge of the browser i.e. sorts elements by their Y coordinates ascending.
-1. Locale specified only if relative direction is specified. This is a visible text of another element.
+1. **Order** - this indicates you're asking for Nth element. For example the '1st' in '1st button'. If not specified, 1 is used.
+1. **Subject type** - Indicates the type of element you are looking for. Default is Any element type. If specified can be one of the following:
+  - button
+  - link
+  - input
+  - textArea _(treated same as input)_
+  - textfield _(treated same as input)_
+1. **Subject name** - visible name of what you are looking for. This must be full - no partial matches are considered.
+1. **Direction** - indicates where you are looking for the element. Default is 'Near' which is generic enough although not reliable when multiple occurences of the seached element exist. This can be also one of the following values:
+  - left from - only takes elements left from another element (must provide Locale)
+  - right from - only takes elements right from another element (must provide Locale)
+  - above - only takes elements above another element (must provide Locale)
+  - below - only takes elements below another element (must provide Locale)
+  - from right - goes from right edge of the browser i.e. sorts elements by their X coordinates descending.
+  - from left - goes from left edge of the browser i.e. sorts elements by their X coordinates ascending.
+  - from bottom- goes from left edge of the browser i.e. sorts elements by their Y coordinates descending.
+  - from top - goes from left edge of the browser i.e. sorts elements by their Y coordinates ascending.
+1. **Locale** specified only if relative direction is specified. This is a visible text of another element.
 
 The query is interpreted in the following manner:
 
