@@ -38,9 +38,9 @@ The query is interpreted in the following manner:
 1st input Password right from Login
 
 will be analysed in the following format
-| Whole instruction                 | Order | Subject Type | Subject Name | Direction | Locale | 
-|---                                | ----- | ----         | -------      | --------- | ----   | 
-|1st input Password right from Login| 0     | Input        | Password     | RightFrom | Login  |
+| Whole instruction                  | Order | Subject Type | Subject Name | Direction | Locale | 
+|  --                                | ----- | ----         | -------      | --------- | ----   | 
+| 1st input Password right from Login| 0     | Input        | Password     | RightFrom | Login  |
 
 Note that none of the parts is mandatory, so the following samples are all valid (if perhaps not all sensible):
 
