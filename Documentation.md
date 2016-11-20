@@ -1,23 +1,3 @@
-# Table of contents
-1. [List of Keywords](#list-of-keywords)
-1. [Common Keyword properties](#common-keyword-properties)
-1. [Web element instructions](#web-element-instructions)
-1. [Highlighting](#highlighting)
-1. [Extracting text](#extracting-text)
-1. [Web element techniques](#web-element-techniques)
-1. [Memory variables](#memory-variables)
-1. [Lazy Expressions](#lazy-expressions)
-1. [Result reports](#result-reports)
-
-# List of Keywords
-Full list of keywords:
-* [Click](#click)
-* [Fill](#fill)
-* [Clear](#clear)
-* [Wait](#wait)
-* [IsVisible](#isvisible)
-* [GoToUrl](#gotourl)
-
 ## Click
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
