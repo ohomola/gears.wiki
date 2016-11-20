@@ -5,8 +5,8 @@ If you want to run functional regression tests on an enterprise web-application 
 > Note: this is an early version of Gears, while some functionality is planned, designed or mocked it might not be available yet - see comments below.
 
 # Table of content
-1. [Gears Debugger](#Gears-Debugger)
-1. [Scenario formats](#Scenario-formats)
+1. [Gears Debugger](#gears-debugger)
+1. [Scenario formats](#scenario-formats)
 
 # Gears Debugger
 
