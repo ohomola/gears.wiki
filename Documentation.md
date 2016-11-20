@@ -57,7 +57,7 @@ Sends keyboard text input to a text field or multi-line text area. The 'What' pa
 ## Accessing Memorized variables
 ## Accessing web-page element text
 ## Helpers
-## SQL
+## SQL query
 # Result reports
 > Note: Not implemented yet.
 
