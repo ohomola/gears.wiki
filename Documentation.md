@@ -2,8 +2,6 @@
 ## Click
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
-Click uses direct lookup by instruction. Samples below.
-
 | Discriminator | What |
 | ------------- | ---- |
 | Click         | Save |
@@ -13,28 +11,20 @@ Click uses direct lookup by instruction. Samples below.
 ### Additional properties
 * Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
 
-
-> Where parameter is a subject for future extensions
-
-| Discriminator | What | Where  |
-| ------------- | ---- | ------ |
-| Click         | Save | bottom |
-
-> This scenario will click on an element with text equal to 'save' (case insensitive) which is the lowest on the screen.
-
-All valid values for Where parameter:
-* left
-* right
-* top
-* bottom
-
 ## Fill
 
-Sends keyboard text input to a text field or multi-line text area. The 'What' parameter indicates a visible label text relative to the input field. This will work for traditional label tags as well as grey 'placeholder' text inside elements.
+Fills a text input element (or dropdown) located by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter **What**. The Fill uses smart lookup, which means that unless a more specific query is specified, the Fill will look for inputs near anything with the requested visible text. See [Web element instructions](#web-element-instructions) for more info.
+
+**Text** parameter is the text to be filled into the element.
 
 | Discriminator | What  | Text  |
 | ------------- | ----- | ----- |
 | Fill          | login | user1 |
+| Fill          | input right from login | password |
+
+### Additional properties
+* Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
+
 
 ## Clear
 ## Wait
