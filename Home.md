@@ -1,8 +1,11 @@
-The Gears framework is made to let your team test defective web applications without digging in their internals. You will not have to learn scripting, you will not have to learn xpath, html or css syntax. You will not have to spend hours tweaking a click action on a badly-designed button. All this work this tool is trying take away from you, to let you focus on the testing aspect and maintenance. Our goal is to make test automation intuitive effort, rather than a technical experience. We want simple stuff to be done simply and as intuitively as to require little or no technical skills. 
+The Gears framework is made to let your team test defective web applications without digging in their internals. You will not have to learn scripting, you will not have to learn xpath, html or css syntax. You will not have to spend hours tweaking a click action on a badly-designed button. This tool will handle all this work and let you focus on the testing mind-work. Our goal is to make test automation intuitive effort, rather than a technical experience. We want simple stuff to be done simply and naturally with little or no technical skills.
 
 If you want to run functional regression tests on an enterprise web-application and you have a large team of business-savvy testers, this is the tool for you. On the contrary if your team is a few technically experienced automation engineers, you might be better off with traditional automation tools or even tailoring your own framework based on free tools like WebDriver.
 
 > Note: this is an early version of Gears, while some functionality is planned, designed or mocked it might not be available yet - see comments below.
+
+# Table of content
+1. [Gears Debugger](#Gears Debugger)
 
 # Gears Debugger
 
