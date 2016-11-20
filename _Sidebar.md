@@ -1,5 +1,11 @@
 ## Documentation links
 [List of Keywords](Documentation#list-of-keywords)  
+* [Click](#click)
+* [Fill](#fill)
+* [Clear](#clear)
+* [Wait](#wait)
+* [IsVisible](#isvisible)
+* [GoToUrl](#gotourl)
 [Common Keyword properties](Documentation#common-keyword-properties)  
 [Web element instructions](Documentation#web-element-instructions)  
 [Highlighting](Documentation#highlighting)  
