@@ -1,3 +1,4 @@
+# List of keywords
 ## Click
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
