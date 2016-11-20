@@ -4,7 +4,6 @@
 1. [Web element instructions](#web-element-instructions)
 1. [Highlighting](#highlighting)
 1. [Extracting text](#extracting-text)
-
 1. [Web element techniques](#web-element-techniques)
 1. [Memory variables](#memory-variables)
 1. [Lazy Expressions](#lazy-expressions)
