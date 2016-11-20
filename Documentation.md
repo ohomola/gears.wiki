@@ -20,8 +20,8 @@ Full list of keywords:
 * [GoToUrl](#gotourl)
 
 ## Click
->!
-Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
+
+>! Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
 Click uses direct lookup by instruction. Samples below.
 
