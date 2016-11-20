@@ -54,10 +54,10 @@ Sends keyboard text input to a text field or multi-line text area. The 'What' pa
 # Memory variables
 
 # Lazy Expressions
-## Accessing Memorized variables
-## Accessing web-page element text
+## Memorized variables
+## Extracting text
 ## Helpers
-## SQL query
+## SQL
 # Result reports
 > Note: Not implemented yet.
 
