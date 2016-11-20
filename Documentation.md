@@ -32,6 +32,26 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 ## GoToUrl 
 # Common Keyword properties
 # Web element instructions
+
+The query is interpreted in the following manner:
+
+1st input Password right from Login
+
+will be analysed in the following format
+| Whole instruction                 | Order | Subject Type | Subject Name | Direction | Locale | 
+|---                                | ----- | ----         | -------      | --------- | ----   | 
+|1st input Password right from Login| 0     | Input        | Password     | RightFrom | Login  |
+
+Note that none of the parts is mandatory, so the following samples are all valid (if perhaps not all sensible):
+
+| Whole instruction                 | Order | Subject Type | Subject Name | Direction | Locale | 
+|---                                | ----- | ----         | -------      | --------- | ----   | 
+| button                            | 0     | Button       |   _Anything _| _Anywhere_|        |
+| login                             | 0     | _Anything_   |   Login      | _Anywhere_|        |
+| 1st                               | 0     | _Anything_   |   Login      | _Anywhere_|        |
+| above login                       | 0     | _Anything_   |   _Anything _| Above     | Login  |
+| 2th login                         | 1     | _Anything_   |   _Anything _| Above     |        |
+
 | Discriminator | What | Comment | 
 | ------------- | ---- | ------- | 
 | Click         | Login | Clicks first element with text 'login' |
