@@ -39,17 +39,25 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 | Click         | link 'Home from left' from right| Clicks first link with text 'Home from right' found from the right side of the screen |
 | Click         | 24th button 'Delete' below first name | Clicks 24th input containing text 'delete' found anywhere under an element with text 'first name'|
 # Highlighting
-
+>TODO
 # Extracting text
+>TODO
 # Web element techniques
+>TODO
 # Memory variables
-
+>TODO
 # Lazy Expressions
+>TODO
 ## Memorized variables
+>TODO
 ## Extracting text
+>TODO
 ## Helpers
+>TODO
 ## SQL
-# Result reports
 > Note: Not implemented yet.
+# Result reports
+>TODO
+
 
 
