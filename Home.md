@@ -6,6 +6,7 @@ If you want to run functional regression tests on an enterprise web-application 
 
 # Table of content
 1. [Gears Debugger](#Gears Debugger)
+1. [Scenario formats](#Scenario formats)
 
 # Gears Debugger
 
