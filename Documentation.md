@@ -78,6 +78,7 @@ Sends keyboard text input to a text field or multi-line text area. The 'What' pa
 ## Accessing web-page element text
 ## Helpers
 ## SQL
+# Result reports
 > Note: Not implemented yet.
 
 
