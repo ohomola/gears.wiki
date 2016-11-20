@@ -36,6 +36,8 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 # Web element instructions
 Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a simplified english expression syntax. The syntax structure effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
 
+### Syntax parts
+
 1. **Order** - this indicates you're asking for Nth element. For example the '1st' in '1st button'. If not specified, 1 is used.
 1. **Subject type** - Indicates the type of element you are looking for. Default is Any element type. If specified can be one of the following:
   - button
@@ -65,11 +67,11 @@ Note that none of the parts is mandatory, so the following samples are all valid
 
 | Whole instruction                 | Order | Subject Type | Subject Name | Direction | Locale | 
 |---                                | ----- | ----         | -------      | --------- | ----   | 
-| button                            | 1     | Button       |   _Anything _| _Anywhere_|        |
+| button                            | 1     | Button       |   _Anything_ | _Anywhere_|        |
 | login                             | 1     | _Anything_   |   Login      | _Anywhere_|        |
 | 1st                               | 1     | _Anything_   |   Login      | _Anywhere_|        |
-| above login                       | 1     | _Anything_   |   _Anything _| Above     | Login  |
-| 2th login                         | 2     | _Anything_   |   _Anything _| Above     |        |
+| above login                       | 1     | _Anything_   |   _Anything_ | Above     | Login  |
+| 2th login                         | 2     | _Anything_   |   _Anything_ | Above     |        |
 
 > Nothing is case-sensitive.
 
