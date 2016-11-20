@@ -60,20 +60,19 @@ Sends keyboard text input to a text field or multi-line text area. The 'What' pa
 ## Wait
 ## IsVisible
 ## GoToUrl 
-# Highlighting
-# Extracting text
-# Common properties
-
-
-
-# Web browser instructions
+# Common Keyword properties
+# Web element instructions
 | Discriminator | What | Comment | 
 | ------------- | ---- | ------- | 
 | Click         | Login | Clicks first element with text 'login' |
 | Click         | 2. button Login from right| Sorts all buttons with text 'login' by their X position from the rightomost to left, then it clicks on the second one in that order|
 | Click         | link 'Home from left' from right| Clicks first link with text 'Home from right' found from the right side of the screen |
 | Click         | 24th button 'Delete' below first name | Clicks 24th input containing text 'delete' found anywhere under an element with text 'first name'|
+# Highlighting
 
+# Extracting text
+# Web element techniquest
+# Memory variables
 
 # Lazy Expressions
 ## Accessing Memorized variables
