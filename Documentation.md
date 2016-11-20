@@ -1,27 +1,39 @@
 # Table of contents
-1. [Web browser keywords](#web-browser-keywords)
-2. [Web browser instructions](#web-browser-instructions)
-3. [Memory variables](#memory-variables)
-4. [Lazy Expressions](#lazy-expressions)
-5. [Result reports](#result-reports)
+1. [List of Keywords](#list-of-keywords)
+1. [Common Keyword properties](#common-keyword-properties)
+1. [Web element instructions](#web-element-instructions)
+1. [Highlighting](#highlighting)
+1. [Extracting text](#extracting-text)
 
+1. [Web element techniques](#web-element-techniques)
+1. [Memory variables](#memory-variables)
+1. [Lazy Expressions](#lazy-expressions)
+1. [Result reports](#result-reports)
 
-# Web browser keywords
-
-All pre-built keywords are based on a principle of black-boxing. The scenario thus should be independent on any internal structure of the application under-test. The same keyword which works on javascript framework-driven websites should also work on legacy web-sites. 
-
-Here follows the list of existing keywords and their sample use:
+# List of Keywords
+Full list of keywords:
+* [Click](#click)
+* [Fill](#fill)
+* [Clear](#clear)
+* [Wait](#wait)
+* [IsVisible](#isvisible)
+* [GoToUrl](#gotourl)
 
 ## Click
 
-Clicks an element identified by a visible text on the screen. It accepts a What as a mandatory parameter, which is the text it should look for. It only clicks on exact text matches (case insensitive). If there is no readable text visible (i.e. icon button) you can provide any unique attribute value of the HTML element (e.g. id) as the What parameter. Click will scan all attribute values, so you do not have to provide the attribute's name, just the value.
+Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
+
+Click uses direct lookup by instruction. Samples below.
 
 | Discriminator | What |
 | ------------- | ---- |
 | Click         | Save |
-> This scenario will click on a first element with text equal to 'save' (case insensitive)
+| Click         | 1st button 'save customer' below 'New Customer'|
+| Click         | 4th button from right|
 
-If multiple matches are found, Click will done on the first match found. For this scenario you can use optional 
+### Additional properties
+* Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
+
 
 > Where parameter is a subject for future extensions
 
@@ -44,6 +56,15 @@ Sends keyboard text input to a text field or multi-line text area. The 'What' pa
 | Discriminator | What  | Text  |
 | ------------- | ----- | ----- |
 | Fill          | login | user1 |
+
+## Clear
+## Wait
+## IsVisible
+## GoToUrl 
+# Highlighting
+# Extracting text
+# Common properties
+
 
 
 # Web browser instructions
