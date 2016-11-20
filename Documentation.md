@@ -70,7 +70,7 @@ Sends keyboard text input to a text field or multi-line text area. The 'What' pa
 # Highlighting
 
 # Extracting text
-# Web element techniquest
+# Web element techniques
 # Memory variables
 
 # Lazy Expressions
