@@ -1,4 +1,5 @@
 # List of keywords
+## Clear
 ## Click
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
@@ -27,11 +28,36 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 ### Additional properties
 * Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
 
-
-## Clear
-## Wait
-## IsVisible
 ## GoToUrl 
+## Include
+
+| Discriminator | FileName             | 
+| ------------- | -----                |
+| Include       | ./MyLoginSteps.xlsx  |
+
+## IsVisible
+
+## Remember
+
+| Discriminator | What               | Variable     |
+| ------------- | -----              | -----        |
+| Remember      | user1              | myLogin      |
+| Fill          | login              | [myLogin]    |
+| Remember      | {Generate.Word(3)} | randomWord   |
+| Fill          | password           | [randomWord] |
+
+## RunScenario
+
+| Discriminator | FileName           | 
+| ------------- | -----              |
+| RunScenario   | ./Test1.xlsx       |
+
+## Wait
+
+| Discriminator | What   | 
+| ------------- | -----  |
+| Wait          | 1000   |
+
 # Common Keyword properties
 # Web element instructions
 Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a simplified english expression syntax. The syntax structure effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
