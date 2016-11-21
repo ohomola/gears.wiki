@@ -1,11 +1,15 @@
 ## Documentation
 - [List of Keywords](Documentation#list-of-keywords)  
+  - [Clear](#cclear)  
   - [Click](#click)  
   - [Fill](#fill)  
-  - [Clear](#clear)  
-  - [Wait](#wait)  
+  - [GoToUrl](#gotourl) 
+  - [Include](include)  
   - [IsVisible](#isvisible)  
-  - [GoToUrl](#gotourl)  
+  - [Remember](#remember)  
+  - [RunScenario](#runscenario)  
+  - [Wait](#wait)  
+ 
 - [Common Keyword properties](Documentation#common-keyword-properties)  
 - [Web element instructions](Documentation#web-element-instructions)  
 - [Highlighting](Documentation#highlighting)  
