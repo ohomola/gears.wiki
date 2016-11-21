@@ -4,7 +4,7 @@
   - [Click](#click)  
   - [Fill](#fill)  
   - [GoToUrl](#gotourl) 
-  - [Include](include)  
+  - [Include](#include)  
   - [IsVisible](#isvisible)  
   - [Remember](#remember)  
   - [RunScenario](#runscenario)  
