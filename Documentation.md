@@ -53,6 +53,7 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 | RunScenario   | ./Test1.xlsx       |
 
 ## Wait
+Waits for spceified number of miliseconds
 
 | Discriminator | What   | 
 | ------------- | -----  |
