@@ -1,7 +1,7 @@
 ## Documentation
 - [List of Keywords](Documentation#list-of-keywords)  
-  - [Clear](#cclear)  
-  - [Click](#click)  
+  - [Clear](Documentation#cclear)  
+  - [Click](Documentation#click)  
   - [Fill](#fill)  
   - [GoToUrl](#gotourl) 
   - [Include](#include)  
