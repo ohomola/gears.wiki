@@ -1,11 +1,15 @@
 # List of keywords
-## AnalyseData
 ## Analysis
+Turns on troubleshooting mode. During troubleshooting mode you will see detailed information in console about executed commands. Additionally each UI action will be highlighted for a short period of time on the screen before any action taken. Use AnalysisOff to turn off the troubleshooting moode.
 ## AnalysisOff
+Turns off troubleshooting mode. See [Analysis](#analysis).
 ## Back
+Moves selected keyword one step back. You can also add a number parameter to specify the numer of steps (e.g. 'back 4' to step 4 steps back)> Console workflow keyword - use this directly in console debugger to control execution (not recommended to inlude into scenario).
 ## Clear
 
+
 ## Click
+
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
 | Discriminator | What |
@@ -18,13 +22,20 @@ Clicks an element identified by a visible text on the screen. The input paramete
 * [Common Keyword properties](Documentation#common-keyword-properties)  
 
 ## Close
+
 ## Comment
+
 ## CsvScenarioReport
+
 ## DoWhatYouWant
+
 ## EndOfScenario
+
 ## Eval
 
+
 ## Fill
+
 Fills a text input element (or dropdown) located by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter **What**. 
 
 >The Fill understands simple instructions differently than Click , which means you do not need to specify 'input next to login' each time you are looking for input labelled 'login'. Instead you can ask just for 'login' - Fill assumes you're looking for something that has a label next to it somewhere.
@@ -40,18 +51,30 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 * Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
 
 ## Forget
+
 ## GoTo
+
 ## GoToUrl
+
 ## Help
+
 ## IsTrue
+
 ## IsUrl
+
 ## IsVisible
+
 ## JUnitScenarioReport
+
 ## LastPlan
+
 ## Open
+
 ## Reload
 
+
 ## Remember
+
 
 | Discriminator | What               | Variable     |
 | ------------- | -----              | -----        |
@@ -62,20 +85,30 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 
 ## Run
 
+
 ## RunScenario
+
 | Discriminator | FileName           | 
 | ------------- | -----              |
 | RunScenario   | ./Test1.xlsx       |
 
 ## SaveHtml
+
 ## Show
+
 ## Skip
+
 ## Start
+
 ## Status
+
 ## Stop
+
 ## Take
 
+
 ## Wait
+
 Waits for specified number of miliseconds
 
 | Discriminator | What   | 
@@ -83,6 +116,7 @@ Waits for specified number of miliseconds
 | Wait          | 1000   |
 
 ## WhatIsIt
+
 
 
 # Common Keyword properties
