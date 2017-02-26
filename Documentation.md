@@ -1,8 +1,12 @@
 # List of keywords
 ## Analysis
 Turns on troubleshooting mode. During troubleshooting mode you will see detailed information in console about executed commands. Additionally each UI action will be highlighted for a short period of time on the screen before any action taken. Use AnalysisOff to turn off the troubleshooting moode.
+#### Console usages
+    analysis
 ## AnalysisOff
 Turns off troubleshooting mode. See [Analysis](#analysis).
+#### Console usages
+    analysisoff
 ## Back
 
 Moves selected keyword one step back. You can also add a number parameter to specify the numer of steps.
@@ -41,9 +45,9 @@ Clicks an element identified by a visible text on the screen. The input paramete
 | Click         | 4th button from right|
 
 #### Console usages
-click save
-click 4th button from right
-show click save
+    click save
+    click 4th button from right
+    show click save
 
 ### Additional properties
 * [Common Keyword properties](Documentation#common-keyword-properties)  
@@ -103,7 +107,7 @@ Forgets all remembered values, which were previously added by Remember keyword.
 ## GoTo
 Skip the plan to Nth step. Use this to skip steps without executing them.
 #### Console usage
-goto 45
+    goto 45
 ## GoToUrl
 Navigates browser to specified URL. Note that the url must be fully formated, (e.g. beginning with http://).
 #### Scenario usage
@@ -112,9 +116,11 @@ Navigates browser to specified URL. Note that the url must be fully formated, (e
 | GoToUrl       | https://github.com/ohomola/gears/wiki/Documentation |     
 
 #### Console usage
-gotourl https://github.com/ohomola/gears/wiki/Documentation
+    gotourl https://github.com/ohomola/gears/wiki/Documentation
 ## Help
 Displays console help with the list of common keywords.
+#### Console usages
+    help
 
 ## IsVisible
 
@@ -128,8 +134,8 @@ Checks the presence of a web element or text in the browser window. The input pa
 | IsVisible     | 4th button from right| true |
 
 #### Console usages
-IsVisible save
-IsVisible 4th button from right
+    IsVisible save
+    IsVisible 4th button from right
 
 > Note: console usages always Expect true result (you cannot specify Expect parameter when calling the keyword from console)
 
@@ -164,7 +170,7 @@ Saves a specified value to a variable for later use. Your currently memorized va
 | Fill          | password           | [randomWord] |
 
 #### Console usages
-remember myUser John
+     remember myUser John
 
 
 ## Run
@@ -172,7 +178,7 @@ remember myUser John
 Executes selected number of steps of your scenario. Use this if you want to run your plan up to given step.
 
 #### Console usages
-run 4
+    run 4
 
 
 ## RunScenario
@@ -197,7 +203,7 @@ Saves current webpage in browser to a file. This file might be different to what
 | SaveHtml   | 
 
 #### Console usage
-savehtml
+    savehtml
 
 > Note: File will be created to the same Output folder as your scenario reports an will have a unique generated name.
 
@@ -211,10 +217,10 @@ When used without parameter, will try to show selected plan keyword. Note that n
 Other usage is prefixing other keyword console commands with the word show. This will perform the same as above, except against the specified command.
 
 #### Console usage
-show
-show click 1st login button
-show fill textfield above password
-show csvscenarioreport
+    show
+    show click 1st login button
+    show fill textfield above password
+    show csvscenarioreport
 
 > Note: Show will use an overlay window to indicate the location of the element. This will stay displayed until a console prompt is confirmed. Note that this blocks your test until user performs an action so it is not recommended to use in live tests.
 
@@ -224,7 +230,7 @@ show csvscenarioreport
 Skips selected number of steps of your scenario.
 
 #### Console usages
-skip 4
+    skip 4
 
 
 ## Stop
@@ -232,7 +238,7 @@ skip 4
 Stops the scenario execution and closes the application.
 
 #### Console usages
-stop
+    stop
 
 
 ## Wait
@@ -257,7 +263,6 @@ The generated instruction will be saved in [it] variable so it can be immediatel
     whatisit
 
 > Note: Your browser will be overlayed by a highlight form window. This will make your browser content unaccessible until you click the overlay.
-
 
 
 
