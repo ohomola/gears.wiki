@@ -32,13 +32,3 @@
  
 - [Common Keyword properties](Documentation#common-keyword-properties)  
 - [Web element instructions](Documentation#web-element-instructions)  
-- [Highlighting](Documentation#highlighting)  
-- [Extracting text](Documentation#extracting-text)  
-- [Web element techniques](Documentation#web-element-techniques)  
-- [Memory variables](Documentation#memory-variables)  
-- [Lazy Expressions](Documentation#lazy-expressions)  
-  - [Memorized variables](Documentation#memorized-variables)  
-  - [Extracting text](Documentation#extracting-text)  
-  - [Helpers](Documentation#helpers)  
-  - [SQL](Documentation#sql)  
-- [Result reports](Documentation#result-reports)  
