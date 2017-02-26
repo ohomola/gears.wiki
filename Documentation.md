@@ -311,26 +311,5 @@ Note that none of the parts is mandatory, so the following samples are all valid
 
 > Nothing is case-sensitive.
 
-# Highlighting
->TODO
-# Extracting text
->TODO
-# Web element techniques
->TODO
-# Memory variables
->TODO
-# Lazy Expressions
->TODO
-## Memorized variables
->TODO
-## Extracting text
->TODO
-## Helpers
->TODO
-## SQL
-> Note: Not implemented yet.
-# Result reports
->TODO
-
 
 
