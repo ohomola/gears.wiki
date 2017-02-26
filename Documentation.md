@@ -4,10 +4,28 @@ Turns on troubleshooting mode. During troubleshooting mode you will see detailed
 ## AnalysisOff
 Turns off troubleshooting mode. See [Analysis](#analysis).
 ## Back
-Moves selected keyword one step back. You can also add a number parameter to specify the numer of steps (e.g. 'back 4' to step 4 steps back)
-> Console workflow keyword - use this directly in console debugger to control execution (not recommended to inlude into scenario).
+
+Moves selected keyword one step back. You can also add a number parameter to specify the numer of steps.
+#### Console Example
+    back 4
 
 ## Clear
+
+Clears a text input element (or dropdown) located by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter **What**. 
+
+See [Fill](#fill) for more info.
+
+#### Scenario examples
+| Discriminator | What  | 
+| ------------- | ----- | 
+| Clear          | login |     
+| Clear          | input right from login |
+
+#### Console examples
+    clear
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
 
 
 ## Click
@@ -44,13 +62,19 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 
 **Text** parameter is the text to be filled into the element.
 
+#### Scenario examples
 | Discriminator | What  | Text  |
 | ------------- | ----- | ----- |
 | Fill          | login | user1 |
 | Fill          | input right from login | password |
 
+#### Console examples
+    fill login with user1
+    fill input right from login with password
+    show fill login with user1
+
 ### Additional properties
-* Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
+* [Common Keyword properties](Documentation#common-keyword-properties)  
 
 ## Forget
 
