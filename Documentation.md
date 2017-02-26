@@ -6,7 +6,8 @@ Turns off troubleshooting mode. See [Analysis](#analysis).
 ## Back
 
 Moves selected keyword one step back. You can also add a number parameter to specify the numer of steps.
-#### Console Example
+#### Console usages
+    back
     back 4
 
 ## Clear
@@ -15,13 +16,13 @@ Clears a text input element (or dropdown) located by a visible text on the scree
 
 See [Fill](#fill) for more info.
 
-#### Scenario examples
+#### Scenario usages
 | Discriminator | What  | 
 | ------------- | ----- | 
 | Clear          | login |     
 | Clear          | input right from login |
 
-#### Console examples
+#### Console usages
     clear
 
 ### Additional properties
@@ -32,27 +33,45 @@ See [Fill](#fill) for more info.
 
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
+#### Scenario usages
 | Discriminator | What |
 | ------------- | ---- |
 | Click         | Save |
 | Click         | 1st button 'save customer' below 'New Customer'|
 | Click         | 4th button from right|
 
+#### Console usages
+click save
+click 4th button from right
+show click save
+
 ### Additional properties
 * [Common Keyword properties](Documentation#common-keyword-properties)  
 
 ## Close
-
+Closes currently open Scenario file an empties the Keyword Execution Plan.
+#### Console usage
+    close
 ## Comment
+Writes text to console. Use this to comment scenario.
+#### Scenario usage
+| Discriminator | Text |
+| ------------- | ---- |
+| Comment | Hello world |
 
+#### Console usage
+    comment Hello world
 ## CsvScenarioReport
-
-## DoWhatYouWant
-
-## EndOfScenario
-
+Creates output file containing results of the scenario in table format.
+> Note: To add this to any scenario, you can also use a command-line argument when executing Gears Interpreter -CsvScenarioReport
+#### Console usage
+    CsvScenarioReport
+    show CsvScenarioReport
 ## Eval
-
+When your selected keyword contains unresolved expression (e.g. reference to a memorized value), this keyword will explicitly resolve that expression without executing the keyword.
+Note that keywords are resolved automatically when run, so you don't need this keyword when using expressions. This keyword is intended for debugging your scenario.
+#### Console usage
+    eval
 
 ## Fill
 
@@ -62,13 +81,13 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 
 **Text** parameter is the text to be filled into the element.
 
-#### Scenario examples
+#### Scenario usages
 | Discriminator | What  | Text  |
 | ------------- | ----- | ----- |
 | Fill          | login | user1 |
 | Fill          | input right from login | password |
 
-#### Console examples
+#### Console usages
     fill login with user1
     fill input right from login with password
     show fill login with user1
@@ -77,31 +96,64 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 * [Common Keyword properties](Documentation#common-keyword-properties)  
 
 ## Forget
-
+Forgets all remembered values, which were previously added by Remember keyword.
+#### Console usage
+    forget
 ## GoTo
-
+Skip the plan to Nth step. Use this to skip steps without executing them.
+#### Console usage
+goto 45
 ## GoToUrl
+Navigates browser to specified URL. Note that the url must be fully formated, (e.g. beginning with http://).
+#### Scenario usage
+| Discriminator | URL  | 
+| ------------- | ----- | 
+| GoToUrl       | https://github.com/ohomola/gears/wiki/Documentation |     
 
+#### Console usage
+gotourl https://github.com/ohomola/gears/wiki/Documentation
 ## Help
-
-## IsTrue
-
-## IsUrl
+Displays console help with the list of common keywords.
 
 ## IsVisible
 
+Checks the presence of a web element or text in the browser window. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
+
+#### Scenario usages
+| Discriminator | What | Expect |
+| ------------- | ---- | ----|
+| IsVisible     | Save | true |
+| IsVisible     | 1st button 'save customer' below 'New Customer'| false |
+| IsVisible     | 4th button from right| true |
+
+#### Console usages
+IsVisible save
+IsVisible 4th button from right
+
+> Note: console usages always Expect true result (you cannot specify Expect parameter when calling the keyword from console)
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
+
 ## JUnitScenarioReport
-
-## LastPlan
-
+Creates output file containing results of the scenario in JUnit-compatible XML format.
+> Note: To add this to any scenario, you can also use a command-line argument when executing Gears Interpreter -JUnitScenarioReport
+#### Console usage
+    JUnitScenarioReport
+    show JUnitScenarioReport
 ## Open
-
+Opens a specified scenario file.
+#### Console usage
+    open c:/mytest.csv
 ## Reload
-
+Reloads the scenario. Use this along with a shared xls document to build automated tests on-the-fly.
+#### Console usage
+    reload
 
 ## Remember
 
-
+Saves a specified value to a variable for later use. Your currently memorized variables are displayed in the console status.
+#### Scenario usages
 | Discriminator | What               | Variable     |
 | ------------- | -----              | -----        |
 | Remember      | user1              | myLogin      |
@@ -109,39 +161,101 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 | Remember      | {Generate.Word(3)} | randomWord   |
 | Fill          | password           | [randomWord] |
 
+#### Console usages
+remember myUser John
+
+
 ## Run
+
+Executes selected number of steps of your scenario. Use this if you want to run your plan up to given step.
+
+#### Console usages
+run 4
 
 
 ## RunScenario
 
+Execute entire scenario plan file. Use this keyword to define scenario-of-scenarios (i.e. Suite).
+
+> Note: You can debug a scenario containing RunScenario steps normally, however the entire RunScenarios will be called end-to-end, you cannot step inside them.
+
+#### Scenario usage
 | Discriminator | FileName           | 
 | ------------- | -----              |
 | RunScenario   | ./Test1.xlsx       |
 
+
 ## SaveHtml
+
+Saves current webpage in browser to a file. This file might be different to what your browser would save. Use this to create HTML snapshots as attachments for bugs.
+
+#### Scenario usage
+| Discriminator | 
+| ------------- | 
+| SaveHtml   | 
+
+#### Console usage
+savehtml
+
+> Note: File will be created to the same Output folder as your scenario reports an will have a unique generated name.
+
 
 ## Show
 
+Displays the inteded action. Used for troubleshooting or while developing new tests.
+
+When used without parameter, will try to show selected plan keyword. Note that not all keywords are 'showable' (typically only UI actions are showable)
+
+Other usage is prefixing other keyword console commands with the word show. This will perform the same as above, except against the specified command.
+
+#### Console usage
+show
+show click 1st login button
+show fill textfield above password
+show csvscenarioreport
+
+> Note: Show will use an overlay window to indicate the location of the element. This will stay displayed until a console prompt is confirmed. Note that this blocks your test until user performs an action so it is not recommended to use in live tests.
+
+
 ## Skip
 
-## Start
+Skips selected number of steps of your scenario.
 
-## Status
+#### Console usages
+skip 4
+
 
 ## Stop
 
-## Take
+Stops the scenario execution and closes the application.
+
+#### Console usages
+stop
 
 
 ## Wait
 
 Waits for specified number of miliseconds
 
+#### Scenario usage
 | Discriminator | What   | 
 | ------------- | -----  |
 | Wait          | 1000   |
 
+
 ## WhatIsIt
+
+Prompts user to indicate a webelement of interest to the application. The application will then attempt to figure out the simplest instruction how to describe this element.
+
+The generated instruction will be saved in [it] variable so it can be immediatelly tested in a followup 'click [it]' command.
+
+> Note: This is a concept version only. Currently only works on Buttons and Links and not all instructions are guaranteed to work at all circumstances.
+
+#### Console usage
+    whatisit
+
+> Note: Your browser will be overlayed by a highlight form window. This will make your browser content unaccessible until you click the overlay.
+
 
 
 
