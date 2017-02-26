@@ -64,6 +64,7 @@ Writes text to console. Use this to comment scenario.
 ## CsvScenarioReport
 Creates output file containing results of the scenario in table format.
 > Note: To add this to any scenario, you can also use a command-line argument when executing Gears Interpreter -CsvScenarioReport
+
 #### Console usage
     CsvScenarioReport
     show CsvScenarioReport
@@ -138,6 +139,7 @@ IsVisible 4th button from right
 ## JUnitScenarioReport
 Creates output file containing results of the scenario in JUnit-compatible XML format.
 > Note: To add this to any scenario, you can also use a command-line argument when executing Gears Interpreter -JUnitScenarioReport
+
 #### Console usage
     JUnitScenarioReport
     show JUnitScenarioReport
@@ -255,6 +257,8 @@ The generated instruction will be saved in [it] variable so it can be immediatel
     whatisit
 
 > Note: Your browser will be overlayed by a highlight form window. This will make your browser content unaccessible until you click the overlay.
+
+
 
 
 
