@@ -1,5 +1,10 @@
 # List of keywords
+## AnalyseData
+## Analysis
+## AnalysisOff
+## Back
 ## Clear
+
 ## Click
 Clicks an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
 
@@ -10,10 +15,16 @@ Clicks an element identified by a visible text on the screen. The input paramete
 | Click         | 4th button from right|
 
 ### Additional properties
-* Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
+* [Common Keyword properties](Documentation#common-keyword-properties)  
+
+## Close
+## Comment
+## CsvScenarioReport
+## DoWhatYouWant
+## EndOfScenario
+## Eval
 
 ## Fill
-
 Fills a text input element (or dropdown) located by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter **What**. 
 
 >The Fill understands simple instructions differently than Click , which means you do not need to specify 'input next to login' each time you are looking for input labelled 'login'. Instead you can ask just for 'login' - Fill assumes you're looking for something that has a label next to it somewhere.
@@ -28,14 +39,17 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 ### Additional properties
 * Technique - specify technique to use for clicking. See [Web element technique](#web-element-techniques)
 
-## GoToUrl 
-## Include
-
-| Discriminator | FileName             | 
-| ------------- | -----                |
-| Include       | ./MyLoginSteps.xlsx  |
-
+## Forget
+## GoTo
+## GoToUrl
+## Help
+## IsTrue
+## IsUrl
 ## IsVisible
+## JUnitScenarioReport
+## LastPlan
+## Open
+## Reload
 
 ## Remember
 
@@ -46,18 +60,30 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 | Remember      | {Generate.Word(3)} | randomWord   |
 | Fill          | password           | [randomWord] |
 
-## RunScenario
+## Run
 
+## RunScenario
 | Discriminator | FileName           | 
 | ------------- | -----              |
 | RunScenario   | ./Test1.xlsx       |
 
+## SaveHtml
+## Show
+## Skip
+## Start
+## Status
+## Stop
+## Take
+
 ## Wait
-Waits for spceified number of miliseconds
+Waits for specified number of miliseconds
 
 | Discriminator | What   | 
 | ------------- | -----  |
 | Wait          | 1000   |
+
+## WhatIsIt
+
 
 # Common Keyword properties
 # Web element instructions
