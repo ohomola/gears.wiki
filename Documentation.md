@@ -269,6 +269,9 @@ The generated instruction will be saved in [it] variable so it can be immediatel
 
 
 # Common Keyword properties
+### SKIP
+Any keyword can be tagged to be always skipped (not executed) by adding column called 'Skip' with value equal to TRUE (case insensitive).
+
 # Web element instructions
 Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a simplified english expression syntax. The syntax structure effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
 
