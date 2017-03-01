@@ -311,5 +311,12 @@ Note that none of the parts is mandatory, so the following samples are all valid
 
 > Nothing is case-sensitive.
 
+# Expressions
+Expressions are parts of user instructions written with special syntax, that cause the system to evaluate them into different values. Those are either used for data parametrisation of tests (via remembered values expressions) or for run-time actions such as randomly generated numbers, dates, or math operations.
 
+### Remembered variables
+Remembered variables are referenced by expressions in brackets []. Use these anywhere in text to cause system to evaluate the brackets into the variable's value. See (Remember)[remember] for more info.
+
+### Code chunk
+TODO
 
