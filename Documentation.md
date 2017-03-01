@@ -321,4 +321,10 @@ Remembered variables are referenced by expressions in brackets []. Use these any
 TODO
 
 # Command line arguments
+### Memory variables
+You can instruct the application to automatically add a variable on start time by adding argument with specific syntax
+
+The following example will add a variable _myVariable_ with value "HelloWorld".
+
+    Gears.Interpreter.exe -myVariable=HelloWorld
 
