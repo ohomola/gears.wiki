@@ -122,6 +122,14 @@ Displays console help with the list of common keywords.
 #### Console usages
     help
 
+## Include
+| Discriminator | FileName | 
+| -------- | ----- | 
+| Include | C:/myTest.Csv |   
+| Include | ./../mytests/myTest.Csv |   
+
+Path can be relative to the Interpreter applicaion location
+
 ## IsVisible
 
 Checks the presence of a web element or text in the browser window. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
