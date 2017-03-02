@@ -14,6 +14,7 @@
   - [GoTo](Documentation#goto)
   - [GoToUrl](Documentation#gotourl)
   - [Help](Documentation#help)
+  - [Include](Documentation#include)
   - [IsVisible](Documentation#isvisible)
   - [JUnitScenarioReport](Documentation#junitscenarioreport)
   - [Open](Documentation#open)
