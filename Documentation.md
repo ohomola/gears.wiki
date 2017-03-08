@@ -72,6 +72,27 @@ Creates output file containing results of the scenario in table format.
 #### Console usage
     CsvScenarioReport
     show CsvScenarioReport
+
+## DragAndDrop
+
+Drags an element identified by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter 'What'. See [Web element instructions](#web-element-instructions) for more info.
+Additional parameters X and Y indicate the vector of the 'drag' action.
+
+> With Analysis on, the drag action will become slower for visual verification. Using Show will highlight the rough line of the drag vector.
+
+
+#### Scenario usages
+| Discriminator | What | X | Y |
+| ------------- | ---- |---|---|
+| DragAndDrop   | 1st button 'Add customer' below 'New Customer'| 300 | 0 |
+
+#### Console usages
+    draganddrop 300 0 1st widget button    
+    show draganddrop 300 0 1st widget button    
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
+
 ## Eval
 When your selected keyword contains unresolved expression (e.g. reference to a memorized value), this keyword will explicitly resolve that expression without executing the keyword.
 Note that keywords are resolved automatically when run, so you don't need this keyword when using expressions. This keyword is intended for debugging your scenario.
@@ -181,6 +202,23 @@ Saves a specified value to a variable for later use. Your currently memorized va
      remember myUser John
 
 
+## Resize
+
+Forces window to take a certain size. The purpose is to stabilise tests in responsive-design applications.
+
+#### Scenario usages
+| Discriminator | What    | Width | Height |
+| ------------- | -----   | ----- | -----  |
+| Resize        | browser | 640 | 480    |
+
+#### Console usage
+    resize browser 640 480
+
+### Additional properties
+            * [Common Keyword properties](Documentation#common-keyword-properties)  
+
+
+
 ## Run
 
 Executes selected number of steps of your scenario. Use this if you want to run your plan up to given step.
@@ -276,6 +314,7 @@ The generated instruction will be saved in [it] variable so it can be immediatel
 
 
 
+
 # Common Keyword properties
 ### SKIP
 Any keyword can be tagged to be always skipped (not executed) by adding column called 'Skip' with value equal to TRUE (case insensitive).
@@ -338,4 +377,3 @@ You can instruct the application to automatically add a variable on start time b
 The following example will add a variable _myVariable_ with value "HelloWorld".
 
     Gears.Interpreter.exe -myVariable=HelloWorld
-
