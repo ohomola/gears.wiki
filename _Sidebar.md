@@ -1,4 +1,3 @@
-## Documentation
 - [List of Keywords](Documentation#list-of-keywords)  
   - [Analysis](Documentation#analysis)
   - [AnalysisOff](Documentation#analysisoff)
@@ -8,6 +7,7 @@
   - [Close](Documentation#close)
   - [Comment](Documentation#comment)
   - [CsvScenarioReport](Documentation#csvscenarioreport)
+  - [DragAndDrop](Documentation#draganddrop)
   - [Eval](Documentation#eval)
   - [Fill](Documentation#fill)
   - [Forget](Documentation#forget)
@@ -20,6 +20,7 @@
   - [Open](Documentation#open)
   - [Reload](Documentation#reload)
   - [Remember](Documentation#remember)
+  - [Resize](Documentation#resize)
   - [Run](Documentation#run)
   - [RunScenario](Documentation#runscenario)
   - [SaveHtml](Documentation#savehtml)
@@ -29,8 +30,10 @@
   - [Wait](Documentation#wait)
   - [WhatIsIt](Documentation#whatisit)
 
- 
+
+
+
 - [Common Keyword properties](Documentation#common-keyword-properties)  
 - [Web element instructions](Documentation#web-element-instructions)  
 - [Expressions](Documentation#expressions)  
-- [Command-line arguments](Documentation#command-line-arguments) 
+- [Command-line arguments](Documentation#command-line-arguments)
