@@ -215,7 +215,7 @@ Forces window to take a certain size. The purpose is to stabilise tests in respo
     resize browser 640 480
 
 ### Additional properties
-            * [Common Keyword properties](Documentation#common-keyword-properties)  
+* [Common Keyword properties](Documentation#common-keyword-properties)  
 
 
 
