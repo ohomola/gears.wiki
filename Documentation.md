@@ -231,12 +231,15 @@ Executes selected number of steps of your scenario. Use this if you want to run 
 
 Execute entire scenario plan file. Use this keyword to define scenario-of-scenarios (i.e. Suite).
 
-> Note: You can debug a scenario containing RunScenario steps normally, however the entire RunScenarios will be called end-to-end, you cannot step inside them.
+> Running Show when RunScenario keyword is selected will step into it, allowing you to debug it's sub-steps. Use back from the first step to return.
 
 #### Scenario usage
 | Discriminator | FileName           | 
 | ------------- | -----              |
 | RunScenario   | ./Test1.xlsx       |
+
+#### Console usages
+    show
 
 
 ## SaveHtml
