@@ -337,6 +337,7 @@ Web element instruction is a text passed to all web-based keywords to specify th
   - right from - only takes elements right from another element (must provide Locale)
   - above - only takes elements above another element (must provide Locale)
   - below - only takes elements below another element (must provide Locale)
+  - under - same as below
   - from right - goes from right edge of the browser i.e. sorts elements by their X coordinates descending.
   - from left - goes from left edge of the browser i.e. sorts elements by their X coordinates ascending.
   - from bottom- goes from left edge of the browser i.e. sorts elements by their Y coordinates descending.
