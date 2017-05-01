@@ -223,8 +223,6 @@ Creates output file containing results of the scenario in JUnit-compatible XML f
     show JUnitScenarioReport
 ## Login
 
-## No
-
 
 ## Off
 
@@ -378,7 +376,18 @@ Stops the scenario execution and closes the application.
 #### Console usages
     stop
 
+
 ## Use
+
+Adds object of specified Type to Context. Use this keyword to turn on a configuration.
+
+#### Console usages
+    use SkipAssertions
+    run
+    SkipAssertions off
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
 
 
 ## Wait
@@ -405,8 +414,6 @@ The generated instruction will be saved in [it] variable so it can be immediatel
 > Note: Your browser will be overlayed by a highlight form window. This will make your browser content unaccessible until you click the overlay.
 
 
-## Yes
-
 
 
 
@@ -420,6 +427,12 @@ You can specify the amount of miliseconds to wait after execution of a keyword w
 
 ### WaitBefore
 You can specify the amount of miliseconds to wait before execution of a keyword with this field. Purpose is to save cluttering your scenario with Wait steps if your website is timeout sensitive.
+
+#### Scenario usages
+| Discriminator | What  | WaitAfter |
+| ------------- | ----- | ------ |
+| Click         | login | 250    |
+
 
 # Web element instructions
 Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a simplified english expression syntax. The syntax structure effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
