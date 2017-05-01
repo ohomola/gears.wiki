@@ -42,6 +42,7 @@ Clicks an element identified by a visible text on the screen. The input paramete
 | ------------- | ---- |
 | Click         | Save |
 | Click         | 1st button 'save customer' below 'New Customer'|
+| Click         | 1st button like 'save' below 'New Customer'|
 | Click         | 4th button from right|
 
 #### Console usages
@@ -122,9 +123,12 @@ Fills a text input element (or dropdown) located by a visible text on the screen
 * [Common Keyword properties](Documentation#common-keyword-properties)  
 
 ## Forget
-Forgets all remembered values, which were previously added by Remember keyword.
+Forgets remembered values, which were previously added by Remember keyword. If specified without parameter, removes all remembered values.
 #### Console usage
     forget
+    remember url http://www.hello.world.com
+    forget url
+
 ## GoTo
 Skip the plan to Nth step. Use this to skip steps without executing them.
 #### Console usage
@@ -138,6 +142,27 @@ Navigates browser to specified URL. Note that the url must be fully formated, (e
 
 #### Console usage
     gotourl https://github.com/ohomola/gears/wiki/Documentation
+
+## HasText
+
+Checks a text input element (or dropdown) located by a visible text on the screen. The input parameter is a query instruction passed as a string to parameter **What**. 
+
+>The HasText understands simple instructions differently than Click , which means you do not need to specify 'input next to login' each time you are looking for input labelled 'login'. Instead you can ask just for 'login' - HasText assumes you're looking for something that has a label next to it somewhere.
+
+**Text** parameter is the text expected.
+
+#### Scenario usages
+| Discriminator | What  | Text  | Expect |
+| ------------- | ----- | ----- | ------ |
+| HasText       | login | user1 | TRUE   |
+| HasText       | input right from login | password | TRUE |
+
+#### Console usages
+    hastext login myname
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
+
 ## Help
 Displays console help with the list of common keywords.
 #### Console usages
@@ -150,6 +175,24 @@ Displays console help with the list of common keywords.
 | Include | ./../mytests/myTest.Csv |   
 
 Path can be relative to the Interpreter applicaion location
+
+## IsSelected
+
+Checks if a checkbox or similar input is selected
+
+#### Scenario usages
+| Discriminator | What | Expect |
+| ------------- | ---- | ----|
+| IsSelected     | Accept Terms and Conditions | true |
+
+#### Console usages
+    IsEnabled Accept Terms and Conditions
+
+> Note: console usages always Expect true result (you cannot specify Expect parameter when calling the keyword from console)
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
+
 
 ## IsVisible
 
@@ -178,14 +221,36 @@ Creates output file containing results of the scenario in JUnit-compatible XML f
 #### Console usage
     JUnitScenarioReport
     show JUnitScenarioReport
+## Login
+
+## No
+
+
+## Off
+
+Removes all objects of specified Type from Context. Use this keyword to turn off a configuration previousl turned-on by Use keyword.
+
+> Note: Off keyword is used as last word in your console command (unlike most keywordw which are itentified as first word in your instruction). Do not use it as 'off SkipAssertions' as it will not be recognized that way.
+
+#### Console usages
+    use SkipAssertions
+    run
+    SkipAssertions off
+
+### Additional properties
+* [Common Keyword properties](Documentation#common-keyword-properties)  
+
 ## Open
 Opens a specified scenario file.
 #### Console usage
     open c:/mytest.csv
 ## Reload
-Reloads the scenario. Use this along with a shared xls document to build automated tests on-the-fly.
+Reloads the scenario. Use this along with a shared xls document to build automated tests on-the-fly. Specify a text parameter to only reload a specific file which contains the parameter in it's path.
 #### Console usage
     reload
+    open c:/myfile_withTest123.xlsx
+    reload myfile
+
 
 ## Remember
 
@@ -231,15 +296,12 @@ Executes selected number of steps of your scenario. Use this if you want to run 
 
 Execute entire scenario plan file. Use this keyword to define scenario-of-scenarios (i.e. Suite).
 
-> Running Show when RunScenario keyword is selected will step into it, allowing you to debug it's sub-steps. Use back from the first step to return.
+> Note: You can debug a scenario containing RunScenario steps normally, however the entire RunScenarios will be called end-to-end, you cannot step inside them.
 
 #### Scenario usage
 | Discriminator | FileName           | 
 | ------------- | -----              |
 | RunScenario   | ./Test1.xlsx       |
-
-#### Console usages
-    show
 
 
 ## SaveHtml
@@ -281,6 +343,33 @@ Skips selected number of steps of your scenario.
 #### Console usages
     skip 4
 
+## SkipAssertions
+
+Configuration Type used to turn off assertions executions.
+
+> Note: This is a configuration, not an active keyword. It changes behaviour of your scenario by merely existing in your data context. Use 'Use' keyword to add it to your context and 'Off' keyword to take it away.
+
+
+#### Scenario usages
+| Discriminator | What |
+| ------------- | ---- |
+| Use           | SkipAssertions |
+| IsVisible         | Somthing which is broken and we know it |
+| Off           | SkipAssertions|
+
+#### Console usages
+    use SkipAssertions
+    run
+    SkipAssertions off
+
+
+## StepOut
+
+Steps out of a scenario. Used only when currently inside a scenario (via Show RunScenario).
+
+#### Console usages
+    stepout
+
 
 ## Stop
 
@@ -288,6 +377,8 @@ Stops the scenario execution and closes the application.
 
 #### Console usages
     stop
+
+## Use
 
 
 ## Wait
@@ -314,6 +405,8 @@ The generated instruction will be saved in [it] variable so it can be immediatel
 > Note: Your browser will be overlayed by a highlight form window. This will make your browser content unaccessible until you click the overlay.
 
 
+## Yes
+
 
 
 
@@ -321,6 +414,12 @@ The generated instruction will be saved in [it] variable so it can be immediatel
 # Common Keyword properties
 ### SKIP
 Any keyword can be tagged to be always skipped (not executed) by adding column called 'Skip' with value equal to TRUE (case insensitive).
+
+### WaitAfter
+You can specify the amount of miliseconds to wait after execution of a keyword with this field. Purpose is to save cluttering your scenario with Wait steps if your website is timeout sensitive.
+
+### WaitBefore
+You can specify the amount of miliseconds to wait before execution of a keyword with this field. Purpose is to save cluttering your scenario with Wait steps if your website is timeout sensitive.
 
 # Web element instructions
 Web element instruction is a text passed to all web-based keywords to specify the query for the keyword. Instruction must follow a simplified english expression syntax. The syntax structure effectivelly breaks the text into several components by it's structural position. There total of 5 different elements:
@@ -334,13 +433,13 @@ Web element instruction is a text passed to all web-based keywords to specify th
   - input
   - textArea _(treated same as input)_
   - textfield _(treated same as input)_
+1. **Accuracy** - use word 'like' before indicating **Subject name** to allow partial text matches. Skip this to match only entire text of element.
 1. **Subject name** - visible name of what you are looking for. This must be full - no partial matches are considered.
 1. **Direction** - indicates where you are looking for the element. Default is 'Near' which is generic enough although not reliable when multiple occurences of the seached element exist. This can be also one of the following values:
   - left from - only takes elements left from another element (must provide Locale)
   - right from - only takes elements right from another element (must provide Locale)
   - above - only takes elements above another element (must provide Locale)
   - below - only takes elements below another element (must provide Locale)
-  - under - same as below
   - from right - goes from right edge of the browser i.e. sorts elements by their X coordinates descending.
   - from left - goes from left edge of the browser i.e. sorts elements by their X coordinates ascending.
   - from bottom- goes from left edge of the browser i.e. sorts elements by their Y coordinates descending.
@@ -355,13 +454,15 @@ The query is interpreted in the following manner:
 
 Note that none of the parts is mandatory, so the following samples are all valid (if perhaps not all sensible):
 
-| Whole instruction                 | Order | Subject Type | Subject Name | Direction | Locale | 
-|---                                | ----- | ----         | -------      | --------- | ----   | 
-| button                            | 1     | Button       |   _Anything_ | _Anywhere_|        |
-| login                             | 1     | _Anything_   |   Login      | _Anywhere_|        |
-| 1st                               | 1     | _Anything_   |   Login      | _Anywhere_|        |
-| above login                       | 1     | _Anything_   |   _Anything_ | Above     | Login  |
-| 2th login                         | 2     | _Anything_   |   _Anything_ | Above     |        |
+| Whole instruction                 | Order | Subject Type | Subject Name | Direction | Locale | Accuracy |
+|---                                | ----- | ----         | -------      | --------- | ----   | Exact |
+| button                            | 1     | Button       |   _Anything_ | _Anywhere_|        | Exact |
+| login                             | 1     | _Anything_   |   Login      | _Anywhere_|        | Exact |
+| 1st                               | 1     | _Anything_   |   Login      | _Anywhere_|        | Exact |
+| above login                       | 1     | _Anything_   |   _Anything_ | Above     | Login  | Exact |
+| 2th login                         | 2     | _Anything_   |   Login      | _Anywhere_|        | Exact |
+| 2nd button like log               | 2     | Button       |   Log        | _Anywhere_|        | Partial |
+| like 'log'                        | 0     | _Anything_   |   Log        | _Anywhere_|        | Partial |
 
 > Nothing is case-sensitive.
 
@@ -381,3 +482,5 @@ You can instruct the application to automatically add a variable on start time b
 The following example will add a variable _myVariable_ with value "HelloWorld".
 
     Gears.Interpreter.exe -myVariable=HelloWorld
+
+Sample usage is to specify base url for your application tests and control them from outer scope.
