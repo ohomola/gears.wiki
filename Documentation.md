@@ -94,6 +94,24 @@ Additional parameters X and Y indicate the vector of the 'drag' action.
 ### Additional properties
 * [Common Keyword properties](Documentation#common-keyword-properties)  
 
+## ErrorLogging
+
+Configuration Type used to automatically take screenshots on error or other error messages during execution.
+
+> Note: This is a configuration, not an active keyword. It changes behaviour of your scenario by merely existing in your data context. Use 'Use' keyword to add it to your context and 'Off' keyword to take it away.
+
+#### Scenario usages
+| Discriminator | What |
+| ------------- | ---- |
+| Use           | ErrorLogging |
+| IsVisible         | Something which is broken |
+| Off           | ErrorLogging|
+
+#### Console usages
+    use ErrorLogging
+    run
+    ErrorLogging off
+
 ## Eval
 When your selected keyword contains unresolved expression (e.g. reference to a memorized value), this keyword will explicitly resolve that expression without executing the keyword.
 Note that keywords are resolved automatically when run, so you don't need this keyword when using expressions. This keyword is intended for debugging your scenario.
@@ -284,10 +302,11 @@ Forces window to take a certain size. The purpose is to stabilise tests in respo
 
 ## Run
 
-Executes selected number of steps of your scenario. Use this if you want to run your plan up to given step.
+Executes selected number of steps of your scenario. Use this if you want to run your plan up to given step. Use 'all' instead of a number to execute from current step to end of scenario.
 
 #### Console usages
     run 4
+    run all
 
 
 ## RunScenario
@@ -314,7 +333,28 @@ Saves current webpage in browser to a file. This file might be different to what
 #### Console usage
     savehtml
 
-> Note: File will be created to the same Output folder as your scenario reports an will have a unique generated name.
+> Note: File will be created to the same Output folder as your scenario reports and will have a unique generated name. You can configure the default path in Gears.Interpreter.exe.config
+
+
+## SaveScreenshot
+
+Saves current browser screen to an image file. 
+What parameter indicates a filename prefix to the created file. Suffix of the file name will be generated.
+
+
+#### Scenario usage
+| Discriminator  | What |
+| -------------  | ---- |
+| SaveScreenshot | Screen1 |
+| SaveScreenshot |  |
+
+#### Console usage
+    SaveScreenshot
+    SaveScreenshot test1
+
+> Note: File will be created to the same Output folder as your scenario reports and will have a unique generated name. You can configure the default path in Gears.Interpreter.exe.config
+
+
 
 
 ## Show
@@ -427,6 +467,9 @@ You can specify the amount of miliseconds to wait after execution of a keyword w
 
 ### WaitBefore
 You can specify the amount of miliseconds to wait before execution of a keyword with this field. Purpose is to save cluttering your scenario with Wait steps if your website is timeout sensitive.
+
+### ScreenshotAfter
+Use True/False to turn on screensaving after execution of the keyword. You can also use specific string instead to give the screenshot a filename prefix (equivalent to giving a What argument to Savescreenshot keyword)
 
 #### Scenario usages
 | Discriminator | What  | WaitAfter |
